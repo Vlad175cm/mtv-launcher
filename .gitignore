@@ -1,0 +1,12 @@
+# build output
+build/
+*.apk
+*.apk.idsig
+
+# signing material
+*.keystore
+*.jks
+
+# local
+.idea/
+*.iml
