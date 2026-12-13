@@ -10,3 +10,4 @@ build/
 # local
 .idea/
 *.iml
+docs/plans/
